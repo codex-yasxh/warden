@@ -1,1 +1,7 @@
 Warden v1 Spec.md
+node_modules/
+.wrangler/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+dist/

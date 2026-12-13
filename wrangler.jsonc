@@ -1,0 +1,15 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "warden-app",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-12-01",
+  "observability": {
+    "enabled": true
+  },
+  "vars": {
+    "TIMEZONE": "Asia/Kolkata"
+  },
+  "triggers": {
+    "crons": ["30 2 * * *"]
+  }
+}
